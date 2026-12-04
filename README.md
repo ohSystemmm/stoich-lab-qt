@@ -2,6 +2,9 @@
 
 An interactive **PySide6 (Qt 6)** desktop simulator for chemical stoichiometry, mass balance conservation, and reversible weight reactions.
 
+## Preview
+![StoichLab Qt preview](assets/v2-preview.png)
+
 ## Features
 
 - **Interactive Stoichiometry & Mass-Balance Table**
