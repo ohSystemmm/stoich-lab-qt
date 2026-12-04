@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stoich-lab-qt"
+version = "2.0.0"
+description = "Interactive PySide6 desktop simulator for stoichiometry, mass balance, and reversible weight reactions."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "PySide6>=6.8.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pyinstaller>=6.0.0",
+]
+
+[project.gui-scripts]
+stoich-lab-qt = "stoich_lab.app:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["stoich_lab*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
